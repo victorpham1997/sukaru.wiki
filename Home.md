@@ -9,7 +9,7 @@
 ---
 
 ## 2. Tech Stack
-- **Frontend**: Phrasee
+- **Frontend**: Phaser
 - **Backend**: Node.js
 - **Communication**: WebSocket  
 - **Database**: Oracle Always Free DB or alternative  
