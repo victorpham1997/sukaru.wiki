@@ -1,7 +1,7 @@
 # Application Development Plan (Skull - Online Version)
 
 ## 1. Project Overview
-- **App Name (tentative)**: 
+- **App Name (tentative)**: 萌萌
 - **Purpose**: To make everyone happy
 - **Target Users**: friend!
 - **Supported Devices / Platforms**: 
