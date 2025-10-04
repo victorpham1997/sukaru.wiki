@@ -9,8 +9,8 @@
 ---
 
 ## 2. Tech Stack
-- **Frontend**: Phaser
-- **Backend**: Node.js
+- **Frontend**: Phaser + React + Vite
+- **Backend**: Node.js Socket.IO
 - **Communication**: WebSocket  
 - **Database**: Oracle Always Free DB or alternative  
 - **Server**: Oracle Cloud Always Free VM  
